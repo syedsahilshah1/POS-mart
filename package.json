@@ -5,11 +5,11 @@
   "main": "electron/main.js",
   "type": "module",
   "scripts": {
-    "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "dev": "node init && concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"",
     "vite": "vite",
     "electron-dev": "electron .",
-    "start": "electron .",
-    "build": "vite build",
+    "start": "node init && electron .",
+    "build": "node init && vite build",
     "lint": "eslint ."
   },
   "dependencies": {
